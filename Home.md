@@ -1,7 +1,7 @@
 Welcome to the PikaStats-1.21.11 wiki!
 # PikaStats — Wiki
 
-A client-side Fabric mod for **Minecraft 1.21.9** that shows [PikaNetwork](https://pika-network.net/)
+A client-side Fabric mod for **Minecraft 1.21.9 till 1.21.11** that shows [PikaNetwork](https://pika-network.net/)
 player statistics right in your chat, powered by the public stats API at
 `stats.pika-network.net`.
 
